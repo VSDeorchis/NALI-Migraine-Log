@@ -62,7 +62,7 @@ All original elements remain **exactly the same**:
 - ✅ "Migraine Monitor and Analytics" - Optima Regular, 24pt
 - ✅ "Neurological Associates of Long Island, P.C." - Optima Bold, 22pt
 - ✅ "Developed by Vincent S. DeOrchis, M.D. M.S. FAAN" - Optima Regular, 12pt
-- ✅ "© 2025 Clinical Insights Consulting Group" - Optima Regular, 12pt
+- ✅ "© 2027 Clinical Insights Consulting Group" - Optima Regular, 12pt
 - ✅ Version number (now shows "Ver 2.0 (1)")
 
 ### Visual Elements:

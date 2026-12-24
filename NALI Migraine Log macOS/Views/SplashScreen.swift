@@ -92,7 +92,7 @@ struct SplashScreen: View {
                 VStack(alignment: .center, spacing: 8) {
                     Text("Developed by Vincent S. DeOrchis, M.D. M.S. FAAN")
                         .font(.custom("Optima-Regular", size: 14, relativeTo: .subheadline))
-                    Text("© 2026 Clinical Insights Consulting Group")
+                    Text("© 2027 Clinical Insights Consulting Group")
                         .font(.custom("Optima-Regular", size: 14, relativeTo: .subheadline))
                     Text(appVersion)
                         .font(.custom("Optima-Regular", size: 14, relativeTo: .subheadline))

@@ -100,7 +100,7 @@ struct SplashScreen: View {
                     Text("Developed by Vincent S. DeOrchis, M.D. M.S. FAAN")
                         .font(.custom("Optima-Regular", size: 12, relativeTo: .caption))
                         .minimumScaleFactor(0.7)
-                    Text("© 2026 Clinical Insights Consulting Group")
+                    Text("© 2027 Clinical Insights Consulting Group")
                         .font(.custom("Optima-Regular", size: 12, relativeTo: .caption))
                         .minimumScaleFactor(0.7)
                     Text(appVersion)
